@@ -16,7 +16,7 @@ data deposit.
 
 ## Data
 
-The code reads the data deposit (Zenodo, DOI to be added). Download it and set `MC_PANNEN_DATA` to its folder, or
+The code reads the data deposit (10.5281/zenodo.25415664). Download it and set `MC_PANNEN_DATA` to its folder, or
 place it as `../Zenodo` next to this repository.
 
 ```
